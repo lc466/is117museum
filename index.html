@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The History of Video Games</title>
+  <meta name="description" content="Pixel & Pulse — A museum-style site exploring the history of video games." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Merriweather:wght@300;400;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#hero">The History of Video Games</a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#tour">Guided Tour</a>
+        <a href="#exhibits">Exhibits</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#ai">AI Orchestration</a>
+        <a class="cta" href="#visit">Visit</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Pixel & Pulse</h1>
+          <p class="subtitle">A playable, AI-orchestrated museum tracing the history, technology, and culture of video games.</p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="#tour">Start Guided Tour</a>
+            <a class="btn ghost" href="#exhibits">Browse Exhibits</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img data-manifest-file="timeline_spacewar.jpg" src="assets/images/timeline_spacewar.jpg" alt="Spacewar on PDP-1">
+        </div>
+      </div>
+    </section>
+
+    <section id="tour" class="tour container">
+      <h2>Guided Tour</h2>
+      <p class="lead">Follow the museum route for a curated experience: Timeline → Arcade & Console → Tech → Design Studio → Community & Ethics → Preservation.</p>
+      <div class="tour-nav">
+        <a href="#timeline" class="tour-step">Interactive Timeline</a>
+        <a href="#arcade-console" class="tour-step">Arcade & Console Hall</a>
+        <a href="#tech" class="tour-step">Tech Turning Points</a>
+        <a href="#studio" class="tour-step">Design Studio</a>
+        <a href="#community" class="tour-step">Community & Ethics</a>
+      </div>
+    </section>
+
+    <section id="exhibits" class="exhibits container">
+      <h2>Main Exhibits</h2>
+      <div class="cards">
+        <article class="card" id="arcade-console">
+          <img data-manifest-file="pong_cabinet.jpg" src="assets/images/pong_cabinet.jpg" alt="Pong cabinet">
+          <div class="card-body">
+            <h3>Arcade to Living Room</h3>
+            <p>Play history's defining games and learn how social spaces shaped design.</p>
+            <a class="btn small" href="#arcade-console">Explore</a>
+          </div>
+        </article>
+
+        <article class="card" id="tech">
+          <img data-manifest-file="mos_6502_die.jpg" src="assets/images/mos_6502_die.jpg" alt="MOS 6502 die">
+          <div class="card-body">
+            <h3>Tech Turning Points</h3>
+            <p>Hardware, chips, and formats that enabled new games and genres.</p>
+            <a class="btn small" href="#tech">Explore</a>
+          </div>
+        </article>
+
+        <article class="card" id="studio">
+          <img data-manifest-file="diagramas_videojuego.png" src="assets/images/diagramas_videojuego.png" alt="Design sketches">
+          <div class="card-body">
+            <h3>Design & Narrative</h3>
+            <p>Hands-on studio showing how mechanics, dynamics and aesthetics create meaning.</p>
+            <a class="btn small" href="#studio">Explore</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img data-manifest-file="gameboy_original.jpg" src="assets/images/gameboy_original.jpg" alt="Game Boy">
+          <div class="card-body">
+            <h3>Indie & DIY Revolution</h3>
+            <p>From bedroom coders to indie studios: the tools and stories that democratized games.</p>
+            <a class="btn small" href="#studio">Explore</a>
+          </div>
+        </article>
+
+        <article class="card" id="community">
+          <img data-manifest-file="atari_2600_pitfall.jpg" src="assets/images/atari_2600_pitfall.jpg" alt="Atari 2600 Pitfall cartridge">
+          <div class="card-body">
+            <h3>Community, Culture & Ethics</h3>
+            <p>Modding, speedrunning, representation, and the responsibilities of preservation.</p>
+            <a class="btn small" href="#community">Explore</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="timeline" class="timeline">
+      <div class="container">
+        <h2>Interactive Timeline</h2>
+        <div class="timeline-strip" id="timelineStrip">
+          <div class="milestone">
+            <img data-manifest-file="timeline_spacewar.jpg" src="assets/images/timeline_spacewar.jpg" alt="Spacewar">
+            <div class="milestone-label">Spacewar! (1962)</div>
+          </div>
+          <div class="milestone">
+            <img data-manifest-file="pong_cabinet.jpg" src="assets/images/pong_cabinet.jpg" alt="Pong">
+            <div class="milestone-label">Pong (1972)</div>
+          </div>
+          <div class="milestone">
+            <img data-manifest-file="atari_2600_pitfall.jpg" src="assets/images/atari_2600_pitfall.jpg" alt="Atari 2600">
+            <div class="milestone-label">Atari 2600 (1977)</div>
+          </div>
+          <div class="milestone">
+            <img data-manifest-file="gameboy_original.jpg" src="assets/images/gameboy_original.jpg" alt="Game Boy">
+            <div class="milestone-label">Game Boy (1989)</div>
+          </div>
+          <div class="milestone">
+            <img data-manifest-file="mos_6502_die.jpg" src="assets/images/mos_6502_die.jpg" alt="MOS 6502">
+            <div class="milestone-label">6502 & Home Computers</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery container">
+      <h2>Gallery</h2>
+      <p class="lead">Selected artifacts, scans and developer sketches from public-domain and Creative Commons sources.</p>
+      <div class="gallery-grid">
+        <img data-manifest-file="gameboy_original.jpg" src="assets/images/gameboy_original.jpg" alt="Game Boy">
+        <img data-manifest-file="pong_cabinet.jpg" src="assets/images/pong_cabinet.jpg" alt="Pong Cabinet">
+        <img data-manifest-file="mos_6502_die.jpg" src="assets/images/mos_6502_die.jpg" alt="6502 die">
+        <img data-manifest-file="diagramas_videojuego.png" src="assets/images/diagramas_videojuego.png" alt="Design Sketches">
+      </div>
+    </section>
+
+    <section id="ai" class="ai-section container">
+      <h2>AI Orchestration</h2>
+      <p class="lead">Our AI concierge personalizes the tour, suggests remixes, and helps preserve context by capturing contributor metadata.</p>
+      <div class="ai-grid">
+        <div>
+          <h3>Personalized Tours</h3>
+          <p>Answer a few questions and the AI tailors a route with time estimates and playable samples.</p>
+        </div>
+        <div>
+          <h3>Design Assistant</h3>
+          <p>In the Design Studio the AI suggests mechanics, balance tweaks and accessible templates.</p>
+        </div>
+        <div>
+          <h3>Preservation Helper</h3>
+          <p>Metadata capture, license checks, and archiving tips help community contributions remain useful.</p>
+        </div>
+      </div>
+      <div class="ai-actions">
+        <button id="startAi" class="btn primary">Start AI Tour</button>
+        <button id="demoAi" class="btn ghost">Preview Recommendation</button>
+      </div>
+    </section>
+
+    <section id="archive" class="container footer-cta">
+      <h3>Want to contribute an artifact or story?</h3>
+      <a class="btn primary" href="#archive">Contribute</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p>© The History of Video Games — curated student project</p>
+      </div>
+      <div class="footer-right">
+        <p>Image credits: <a href="assets/images/images_manifest.json">manifest</a> (<span id="attributionSummary">loading…</span>)</p>
+        <ul class="attribution-list" id="attributionList" aria-label="Image attributions"></ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

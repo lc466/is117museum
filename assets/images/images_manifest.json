@@ -1,0 +1,65 @@
+{
+  "images": [
+    {
+      "exhibit": "timeline",
+      "items": [
+        {
+          "filename": "timeline_spacewar.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Spacewar%21-PDP-1-20070512.jpg",
+          "attribution": "Joi Ito (via Flickr), CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/",
+          "notes": "Spacewar! on PDP-1 (Wikimedia Commons, CC BY 2.0)"
+        }
+      ]
+    },
+    {
+      "exhibit": "arcade_console",
+      "items": [
+        {
+          "filename": "pong_cabinet.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Pong-cabinet.jpg",
+          "attribution": "Irene De Franco / Ass. Cult. Verde Binario — Public Domain (PD-self), via Wikimedia Commons",
+          "notes": "Pong arcade cabinet (public domain)"
+        },
+        {
+          "filename": "atari_2600_pitfall.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Cartucho_de_Atari_2600_del_juego_Pitfall.jpg",
+          "attribution": "JoRgE-1987, CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/",
+          "notes": "Atari 2600 cartridge (Pitfall)"
+        }
+      ]
+    },
+    {
+      "exhibit": "tech",
+      "items": [
+        {
+          "filename": "mos_6502_die.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/MOS_6502_die.jpg",
+          "attribution": "Pauli Rautakorpi, CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/",
+          "notes": "MOS 6502 die (Wikimedia Commons, CC BY 3.0)"
+        }
+      ]
+    },
+    {
+      "exhibit": "studio",
+      "items": [
+        {
+          "filename": "diagramas_videojuego.png",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Diagramas-videojuego.png",
+          "attribution": "Antimundo, CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/",
+          "notes": "Designer sketches — CC BY-SA"
+        }
+      ]
+    },
+    {
+      "exhibit": "community",
+      "items": [
+        {
+          "filename": "gameboy_original.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Game-Boy-Original.jpg",
+          "attribution": "Evan-Amos, Public Domain — https://commons.wikimedia.org/wiki/File:Game-Boy-Original.jpg",
+          "notes": "Game Boy (public domain image by Evan-Amos)"
+        }
+      ]
+    }
+  ]
+}

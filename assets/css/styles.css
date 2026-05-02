@@ -1,0 +1,86 @@
+:root{
+  --bg-dark:#0B1020;
+  --accent-cyan:#00F0FF;
+  --accent-mag:#FF2D95;
+  --accent-gold:#FFD166;
+  --paper:#F6F2E6;
+  --text-dark:#0F1724;
+  --muted:#A6B0BD;
+  --max-width:1200px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+  background:linear-gradient(180deg,var(--bg-dark),#07101a);color:#fff;-webkit-font-smoothing:antialiased;
+}
+.container{max-width:var(--max-width);margin:0 auto;padding:28px}
+.site-header{position:sticky;top:0;background:rgba(11,16,32,0.6);backdrop-filter:blur(6px);z-index:40;border-bottom:1px solid rgba(255,255,255,0.04)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+.logo{font-family:Orbitron, sans-serif;color:var(--accent-gold);text-decoration:none;font-weight:700}
+.main-nav{display:flex;gap:18px;align-items:center}
+.main-nav a{color:#dbe6ee;text-decoration:none;padding:8px 10px;border-radius:6px}
+.main-nav a.cta{background:var(--accent-cyan);color:#06121a;font-weight:700}
+.nav-toggle{display:none;background:none;border:0;color:#fff;font-size:20px}
+
+.hero{padding:60px 0}
+.hero-inner{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center}
+.hero h1{font-family:Orbitron, sans-serif;font-size:48px;margin:0;color:var(--accent-gold)}
+.subtitle{color:var(--muted);font-size:18px;margin-top:10px}
+.hero-ctas{margin-top:18px}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none}
+.btn.primary{background:var(--accent-cyan);color:#06121a;font-weight:700}
+.btn.ghost{background:transparent;border:2px solid rgba(255,255,255,0.06);color:#fff}
+.btn.small{padding:8px 12px;font-size:14px}
+
+.hero-media img{width:100%;height:auto;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,0.6)}
+
+.tour{padding:30px 0;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent)}
+.tour-nav{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.tour-step{background:rgba(255,255,255,0.03);padding:10px 14px;border-radius:8px;color:#fff;text-decoration:none}
+
+.exhibits{padding:48px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:rgba(255,255,255,0.02);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:180px;object-fit:cover}
+.card-body{padding:14px}
+.card h3{margin:0 0 8px 0;font-family:Orbitron, sans-serif;color:var(--accent-cyan)}
+.card p{margin:0 0 12px;color:var(--muted)}
+
+.timeline{padding:40px 0;background:linear-gradient(180deg,transparent,rgba(0,0,0,0.2))}
+.timeline-strip{display:flex;gap:18px;overflow:auto;padding:12px 8px}
+.milestone{min-width:220px;background:rgba(255,255,255,0.02);border-radius:10px;flex:0 0 auto}
+.milestone img{width:100%;height:140px;object-fit:cover;border-radius:10px 10px 0 0}
+.milestone-label{padding:8px;color:var(--muted);font-weight:600}
+
+.gallery{padding:40px 0}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gallery-grid img{width:100%;height:180px;object-fit:cover;border-radius:8px}
+
+.ai-section{padding:48px 0}
+.ai-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ai-actions{margin-top:18px}
+
+.footer-cta{padding:28px 0;text-align:center}
+.site-footer{background:#06101a;padding:18px 0;border-top:1px solid rgba(255,255,255,0.03)}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;color:var(--muted)}
+.footer-inner a{color:var(--accent-cyan)}
+.attribution-list{margin:10px 0 0;padding-left:1.2rem;font-size:13px;line-height:1.45;color:var(--muted);max-width:720px}
+.attribution-list li{margin-bottom:6px}
+
+/* Responsive */
+@media (max-width: 900px){
+  .hero-inner{grid-template-columns:1fr}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width: 640px){
+  .cards{grid-template-columns:1fr}
+  .hero h1{font-size:36px}
+  .main-nav{display:none}
+  .nav-toggle{display:block}
+  .timeline-strip{gap:12px}
+}
+
+/* Accessibility focus */
+a:focus,button:focus{outline:3px solid rgba(0,240,255,0.18);outline-offset:2px}
